@@ -1,0 +1,29 @@
+# Dossiers générés à la compilation
+bin/
+obj/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Bases de données locales (recréées avec sql/creation.sql)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Windows / macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Résultats de tests et paquets
+TestResults/
+*.nupkg
