@@ -30,7 +30,7 @@ CREATE TABLE Question(
 CREATE TABLE Gardien(
                         Id INTEGER PRIMARY KEY AUTOINCREMENT ,
                         nom VARCHAR(50),
-                        pvMax INT,
+                        pvGardien INT,
                         Id_Salle INTEGER NOT NULL,
                         UNIQUE(Id_Salle),
                         FOREIGN KEY(Id_Salle) REFERENCES Salle(Id)
