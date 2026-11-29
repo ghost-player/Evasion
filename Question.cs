@@ -1,5 +1,5 @@
 //INFOS DU JEU
-class Question
+public class Question
 {
     public string Texte="";
     public string ans_a= "";
@@ -7,5 +7,8 @@ class Question
     public string ans_c="";
     public string answer="";
     public int difficulty;
+
+    public List<Question> questions = new List<Question>()
+    
 }
 
