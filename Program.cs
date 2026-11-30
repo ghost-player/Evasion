@@ -7,7 +7,7 @@ var points = 0;
 var erreur = 0;
 var game = true;
 
-//Affichage.Intro();
+Affichage.Intro();
 Console.WriteLine(" ");
 int volonté = 0;
 while (volonté != 1 && volonté != 3)
