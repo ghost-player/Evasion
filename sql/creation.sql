@@ -30,7 +30,7 @@ CREATE TABLE Question(
 CREATE TABLE Gardien(
                         Id INTEGER PRIMARY KEY AUTOINCREMENT ,
                         nom VARCHAR(50),
-                        pvGardien INT,
+                        pvGardien INT ,
                         Id_Salle INTEGER NOT NULL,
                         UNIQUE(Id_Salle),
                         FOREIGN KEY(Id_Salle) REFERENCES Salle(Id)
@@ -64,6 +64,13 @@ VALUES ('Salle 1', 'Algorythmie', '1' ),
        ('Salle 3', 'Logique', '3'),
        ('Salle 4', 'Culture G', '4'),
        ('Salle 5', 'Anglais', '5');
+
+INSERT INTO Gardien(nom, pvGardien, Id_Salle) 
+VALUES ('Algotron', '2', '1'),
+       ('Recrutor', '2', '2'),
+       ('Paradoxe', '2', '3'),
+       ('G-Slam', '2', '4'),
+       ('Shakespear', '2', '5');
 
 -- =====Salle 1 : Algorythmie =====  
 INSERT INTO Question (question, ans_a, ans_b, ans_c, answer, difficulty, Id_Salle) 
@@ -129,3 +136,6 @@ VALUES ('Comment dit-on « chat » en anglais ?', 'dog', 'cat', 'bird', 'B', 1, 
        ('Quel est le prétérit du verbe « go » ?', 'goed', 'gone', 'went', 'C', 2, 5),
        ('Que signifie « although » ?', 'parce que', 'bien que', 'pendant que', 'B', 2, 5),
        ('Complète : If I ___ rich, I would travel.', 'am', 'were', 'will be', 'B', 2, 5);
+
+
+DELETE FROM Question WHERE rowid BETWEEN 101 AND 150;
